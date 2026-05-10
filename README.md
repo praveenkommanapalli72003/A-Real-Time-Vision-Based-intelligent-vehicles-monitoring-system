@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚗 Intelligent Vehicle Monitoring System
 
 A real-time AI-powered system for **vehicle detection, tracking, speed estimation, behavior analysis, and accident detection** using YOLOv8 + DeepSORT. Includes both a **Command Line Interface (CLI)** and a **Web Interface** (React + FastAPI).
@@ -327,3 +328,7 @@ python test_mock.py
 ## 📄 License
 
 This project is for educational and research purposes.
+=======
+# A-Real-Time-Vision-Based-intelligent-vehicles-monitoring-system
+AI-powered real-time vehicle monitoring system using YOLOv9c, DeepSORT, Kalman Filter, and FastAPI for vehicle detection, tracking, speed estimation, and driving behavior analysis
+>>>>>>> 234564105c9830e17c43fc365501741e5fd1e5cf
